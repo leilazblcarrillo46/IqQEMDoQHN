@@ -1,0 +1,23 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print("Random number: ", random_number)
+
+list_of_names = ["Alice", "Bob", "Charlie", "David"]
+random_name = random.choice(list_of_names)
+print("Random name: ", random_name)
+
+word_list = ["hello", "world", "python", "code", "random"]
+random_word = random.choice(word_list)
+print("Random word: ", random_word)
+
+random_float = random.uniform(1.0, 10.0)
+print("Random floating point number: ", random_float)
+
+random_boolean = random.choice([True, False])
+print("Random boolean value: ", random_boolean)
+```
